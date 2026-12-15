@@ -13,8 +13,8 @@ A Helm chart to deploy A Cloud Agent - Python.
 To install the chart with the release name `my-release`:
 
 ```console
-helm repo add owf	https://openwallet-foundation.github.io/helm-charts/
-helm install my-release owf/acapy
+helm repo add dcf	https://digital-credential-frameworks.github.io/helm-charts/
+helm install my-release dcf/acapy
 ```
 
 The command deploys ACA-Py agent, along with PostgreSQL on the Kubernetes cluster in the default configuration. The [Parameters](#parameters) section lists the parameters that can be configured during installation.
@@ -421,7 +421,7 @@ postgres:
 
 ```bash
 helm get values <release> -n <namespace> -o yaml > values.before.yaml
-helm upgrade <release> owf/acapy -n <namespace> -f values.before.yaml -f values.migration.yaml
+helm upgrade <release> dcf/acapy -n <namespace> -f values.before.yaml -f values.migration.yaml
 ```
 
 4) Restore into the new Postgres:
