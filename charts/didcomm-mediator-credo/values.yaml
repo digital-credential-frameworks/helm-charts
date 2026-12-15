@@ -161,7 +161,7 @@ resources: {}
 ## @param environment [array] Variables to be passed to the container. See the mediator's README for every option.
 ## The wallet key (ASKAR__STORE_KEY) and Firebase projects (PUSH_NOTIFICATIONS__FIREBASE__PROJECTS) are
 ## added by the chart from its secret. Variables read by the 0.5.x mediator are rejected.
-## ref: https://github.com/openwallet-foundation/didcomm-mediator-credo#configuration
+## ref: https://github.com/digital-credential-frameworks/didcomm-mediator-credo#configuration
 environment:
   - name: LOG_LEVEL
     value: info
