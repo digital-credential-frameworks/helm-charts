@@ -19,7 +19,7 @@ fi
 if [[ ! -f .github/ct.yaml ]]; then
   die "Missing .github/ct.yaml config"
 fi
-cluster="owf-${chart}-dev"
+cluster="dcf-${chart}-dev"
 kc_dir="${repo_root}/.kube"
 kc_file="${kc_dir}/${cluster}.kubeconfig"
 mkdir -p "${kc_dir}"

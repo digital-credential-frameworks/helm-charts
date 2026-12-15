@@ -1,5 +1,5 @@
 ###################################################################################################
-# Makefile: OpenWallet Foundation Helm Charts                                                                      #
+# Makefile: Digital Credential Frameworks Helm Charts                                             #
 # Goal: Simple, readable developer ergonomics mirroring CI (see hack/versions.env for tool pins)  #
 ###################################################################################################
 

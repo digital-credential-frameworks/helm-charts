@@ -65,7 +65,7 @@ fi
 echo "[post-create] Done."
 echo ""
 echo "╔════════════════════════════════════════════════════════════╗"
-echo "║       OpenWallet Foundation Helm Charts Devcontainer      ║"
+echo "║   Digital Credential Frameworks Helm Charts Devcontainer   ║"
 echo "╚════════════════════════════════════════════════════════════╝"
 echo ""
 echo "Quick commands:"
