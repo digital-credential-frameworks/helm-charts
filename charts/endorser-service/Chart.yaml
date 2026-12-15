@@ -15,7 +15,7 @@ maintainers:
 dependencies:
   - name: acapy
     version: "1.0.2"
-    repository: "https://openwallet-foundation.github.io/helm-charts/"
+    repository: "https://digital-credential-frameworks.github.io/helm-charts/"
     condition: acapy.enabled
   - name: postgres
     version: 0.15.5

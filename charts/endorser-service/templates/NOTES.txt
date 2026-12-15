@@ -82,7 +82,7 @@ Auto-endorse requests: {{ .Values.api.autoEndorseRequests }}
 DOCUMENTATION:
 ==============
 For more information, visit:
-- Endorser Service: https://github.com/openwallet-foundation/acapy-endorser-service
+- Endorser Service: https://github.com/digital-credential-frameworks/acapy-endorser-service
 - ACA-Py: https://aca-py.org
 
 To view your chart values:
