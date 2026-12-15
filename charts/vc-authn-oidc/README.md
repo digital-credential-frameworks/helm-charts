@@ -9,9 +9,9 @@ Make sure to read the [best practices](/docs/BestPractices.md) to be used when p
 ## TL;DR
 
 ```console
-helm repo add owf	https://openwallet-foundation.github.io/helm-charts
+helm repo add dcf	https://digital-credential-frameworks.github.io/helm-charts
 helm repo update
-helm install my-release owf/vc-authn-oidc
+helm install my-release dcf/vc-authn-oidc
 ```
 
 ## Prerequisites
@@ -26,8 +26,8 @@ helm install my-release owf/vc-authn-oidc
 To install the chart with the release name `my-release`:
 
 ```console
-helm repo add owf https://openwallet-foundation.github.io/helm-charts
-helm install my-release owf/vc-authn-oidc
+helm repo add dcf https://digital-credential-frameworks.github.io/helm-charts
+helm install my-release dcf/vc-authn-oidc
 ```
 
 The command deploys vc-authn-oidc with AcaPY agent, along with the MongoDB and PostgrSQL prerequisites on the Kubernetes cluster in the default configuration. The [Parameters](#parameters) section lists the parameters that can be configured during installation.
@@ -408,7 +408,7 @@ Update any external references (e.g. NetworkPolicies, firewall rules, monitoring
 
 For full step-by-step instructions including dump/restore commands and GitOps (Argo CD / Flux) notes, see the **acapy chart upgrading guide**:
 
-> 📖 [acapy chart README → Upgrading: 0.x → 1.0.0](https://github.com/openwallet-foundation/helm-charts/blob/main/charts/acapy/README.md#upgrading)
+> 📖 [acapy chart README → Upgrading: 0.x → 1.0.0](https://github.com/digital-credential-frameworks/helm-charts/blob/main/charts/acapy/README.md#upgrading)
 
 The migration procedure in brief:
 

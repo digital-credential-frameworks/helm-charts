@@ -131,7 +131,7 @@ mongodb:
 ### Step 6: Upgrade the Helm Release
 
 ```bash
-helm upgrade <release-name> owf/vc-authn-oidc \
+helm upgrade <release-name> dcf/vc-authn-oidc \
   -n <namespace> \
   -f current-values.yaml \
   -f migration-values.yaml \
@@ -258,7 +258,7 @@ externalMongodb:
 ### Step 5: Upgrade/Install
 
 ```bash
-helm upgrade --install <release-name> owf/vc-authn-oidc \
+helm upgrade --install <release-name> dcf/vc-authn-oidc \
   -n <namespace> \
   -f external-mongodb-values.yaml \
   --version <new-chart-version>
@@ -283,7 +283,7 @@ kubectl delete pvc -l app.kubernetes.io/instance=<release-name> -n <namespace>
 ### Step 2: Install New Version
 
 ```bash
-helm install <release-name> owf/vc-authn-oidc \
+helm install <release-name> dcf/vc-authn-oidc \
   -n <namespace> \
   --version <new-chart-version>
 ```
@@ -361,7 +361,7 @@ If the migration fails and you need to rollback:
 helm rollback <release-name> <previous-revision> -n <namespace>
 
 # Or reinstall previous version
-helm install <release-name> owf/vc-authn-oidc \
+helm install <release-name> dcf/vc-authn-oidc \
   -n <namespace> \
   --version <previous-chart-version> \
   -f current-values.yaml
@@ -377,8 +377,8 @@ Follow the restore steps from Path A, Step 7, but target the old MongoDB instanc
 
 If you encounter issues not covered in this guide:
 
-1. Check the [vc-authn-oidc GitHub issues](https://github.com/openwallet-foundation/vc-authn-oidc/issues)
-2. Review the [Helm chart documentation](https://github.com/openwallet-foundation/helm-charts)
+1. Check the [vc-authn-oidc GitHub issues](https://github.com/digital-credential-frameworks/acapy-vc-authn-oidc/issues)
+2. Review the [Helm chart documentation](https://github.com/digital-credential-frameworks/helm-charts)
 3. Open a new issue with:
    - Chart version (before and after)
    - Error messages

@@ -1,6 +1,6 @@
 dependencies:
 - name: acapy
-  repository: https://openwallet-foundation.github.io/helm-charts/
+  repository: https://digital-credential-frameworks.github.io/helm-charts/
   version: 1.1.1
 - name: mongodb
   repository: oci://registry-1.docker.io/cloudpirates
@@ -8,5 +8,5 @@ dependencies:
 - name: common
   repository: https://charts.bitnami.com/bitnami
   version: 2.38.0
-digest: sha256:ba118b76bd482d1a50a9d356bb3ffab80c7b4d80f496cffdee5928b3f69d9ff0
+digest: sha256:5c8d2ea856a0086650a10658e568b8ff50fb6cffa99be3773c6ab272676f5af1
 generated: "2026-10-06T17:24:39.491941-07:00"
