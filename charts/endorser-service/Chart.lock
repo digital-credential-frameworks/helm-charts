@@ -1,9 +1,9 @@
 dependencies:
 - name: acapy
-  repository: https://openwallet-foundation.github.io/helm-charts/
+  repository: https://digital-credential-frameworks.github.io/helm-charts/
   version: 1.0.2
 - name: postgres
   repository: oci://registry-1.docker.io/cloudpirates
   version: 0.15.5
-digest: sha256:4091e70804eba48b19f49b2bab43c0f15d44c89115330690cac7903348dbbaa3
+digest: sha256:077dce6b2733c73b38e31ed47a2b08d37e8001b01c5b53dae206c85553bbe763
 generated: "2026-04-22T18:24:45.010748-07:00"
