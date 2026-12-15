@@ -1,6 +1,6 @@
-# Contributing to OpenWallet Foundation Helm Charts
+# Contributing to Digital Credential Frameworks Helm Charts
 
-Thank you for contributing to the OpenWallet Foundation Helm Charts repository!
+Thank you for contributing to the Digital Credential Frameworks Helm Charts repository!
 
 To maintain clarity, consistency, and automation reliability, please follow these contribution guidelines.
 
@@ -8,7 +8,7 @@ To maintain clarity, consistency, and automation reliability, please follow thes
 
 - **Keep PRs focused:** Focus each PR on a single chart - introduce a new chart or modify an existing one. CI will validate this for you.
 
-- **Chart location:** Create new charts under `charts/<CHART>` with a meaningful name that reflects the OWF project.
+- **Chart location:** Create new charts under `charts/<CHART>` with a meaningful name that reflects the DCF sub-project.
 
 - **Chart versioning:** Don't bump the chart `version` in `Chart.yaml` - automation handles version increments.
 

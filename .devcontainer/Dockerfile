@@ -1,4 +1,4 @@
-## Devcontainer Dockerfile for OWF Helm Charts
+## Devcontainer Dockerfile for DCF Helm Charts
 ## Uses pinned versions (ARGs) – defaults align with hack/versions.env.
 ## Rebuild after changing ARG values or hack/versions.env.
 

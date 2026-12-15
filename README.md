@@ -1,21 +1,21 @@
-# OpenWallet Foundation Helm Charts
+# Digital Credential Frameworks Helm Charts
 
-This repository hosts Helm charts for projects belonging to the OpenWallet Foundation.
+This repository hosts Helm charts for the Digital Credential Frameworks sub-projects at LF Decentralized Trust.
 
 ## Quick Start
 
 Add the Helm repository:
 
 ```bash
-helm repo add owf https://openwallet-foundation.github.io/helm-charts
+helm repo add dcf https://digital-credential-frameworks.github.io/helm-charts
 helm repo update
 ```
 
 Search and install charts:
 
 ```bash
-helm search repo owf
-helm install my-release owf/<chart-name>
+helm search repo dcf
+helm install my-release dcf/<chart-name>
 ```
 
 ## Development

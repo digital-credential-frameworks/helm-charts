@@ -1,4 +1,4 @@
-// Dev Container for OWF Helm charts repository
+// Dev Container for DCF Helm charts repository
 // Rationale:
 //  - Mirrors CI toolchain versions (single source in hack/versions.env)
 //  - Provides Docker + kind for chart-testing install tests
@@ -12,7 +12,7 @@
 //   3. Run `make tools-check`
 //
 {
-  "name": "owf-helm-charts-dev",
+  "name": "dcf-helm-charts-dev",
   "build": {
     "dockerfile": "Dockerfile",
     "context": "..", // Required so COPY hack/versions.env works (needs repo root context)
