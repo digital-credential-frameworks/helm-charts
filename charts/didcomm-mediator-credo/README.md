@@ -7,9 +7,9 @@ A Helm chart to deploy the DIDComm Mediator Credo service.
 ## TL;DR
 
 ```console
-helm repo add owf	https://openwallet-foundation.github.io/helm-charts/
+helm repo add dcf	https://digital-credential-frameworks.github.io/helm-charts/
 helm repo update
-helm install my-release owf/didcomm-mediator-credo
+helm install my-release dcf/didcomm-mediator-credo
 ```
 
 ## Prerequisites
@@ -23,8 +23,8 @@ helm install my-release owf/didcomm-mediator-credo
 To install the chart with the release name `my-release`:
 
 ```console
-helm repo add owf	https://openwallet-foundation.github.io/helm-charts/
-helm install my-release owf/didcomm-mediator-credo
+helm repo add dcf	https://digital-credential-frameworks.github.io/helm-charts/
+helm install my-release dcf/didcomm-mediator-credo
 ```
 
 > **Tip**: List all releases using `helm list`
