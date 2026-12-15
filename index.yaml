@@ -26,7 +26,7 @@ entries:
     name: acapy
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/acapy-1.1.1/acapy-1.1.1.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/acapy-1.1.1/acapy-1.1.1.tgz
     version: 1.1.1
   - apiVersion: v2
     appVersion: 1.6.0
@@ -53,7 +53,7 @@ entries:
     name: acapy
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/acapy-1.1.0/acapy-1.1.0.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/acapy-1.1.0/acapy-1.1.0.tgz
     version: 1.1.0
   - apiVersion: v2
     appVersion: 1.6.0
@@ -80,7 +80,7 @@ entries:
     name: acapy
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/acapy-1.0.4/acapy-1.0.4.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/acapy-1.0.4/acapy-1.0.4.tgz
     version: 1.0.4
   - apiVersion: v2
     appVersion: 1.6.0
@@ -107,7 +107,7 @@ entries:
     name: acapy
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/acapy-1.0.3/acapy-1.0.3.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/acapy-1.0.3/acapy-1.0.3.tgz
     version: 1.0.3
   - apiVersion: v2
     appVersion: 1.5.1
@@ -134,7 +134,7 @@ entries:
     name: acapy
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/acapy-1.0.2/acapy-1.0.2.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/acapy-1.0.2/acapy-1.0.2.tgz
     version: 1.0.2
   - apiVersion: v2
     appVersion: 1.5.1
@@ -161,7 +161,7 @@ entries:
     name: acapy
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/acapy-1.0.1/acapy-1.0.1.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/acapy-1.0.1/acapy-1.0.1.tgz
     version: 1.0.1
   - apiVersion: v2
     appVersion: 1.4.0
@@ -188,7 +188,7 @@ entries:
     name: acapy
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/acapy-1.0.0/acapy-1.0.0.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/acapy-1.0.0/acapy-1.0.0.tgz
     version: 1.0.0
   - apiVersion: v2
     appVersion: 1.3.1
@@ -215,7 +215,7 @@ entries:
     name: acapy
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/acapy-0.2.3/acapy-0.2.3.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/acapy-0.2.3/acapy-0.2.3.tgz
     version: 0.2.3
   - apiVersion: v2
     appVersion: 1.3.1
@@ -242,7 +242,7 @@ entries:
     name: acapy
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/acapy-0.2.2/acapy-0.2.2.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/acapy-0.2.2/acapy-0.2.2.tgz
     version: 0.2.2
   - apiVersion: v2
     appVersion: 1.3.1
@@ -269,7 +269,7 @@ entries:
     name: acapy
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/acapy-0.2.1/acapy-0.2.1.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/acapy-0.2.1/acapy-0.2.1.tgz
     version: 0.2.1
   - apiVersion: v2
     appVersion: 1.3.1
@@ -296,7 +296,7 @@ entries:
     name: acapy
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/acapy-0.2.0/acapy-0.2.0.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/acapy-0.2.0/acapy-0.2.0.tgz
     version: 0.2.0
   - apiVersion: v2
     appVersion: 1.3.1
@@ -323,7 +323,7 @@ entries:
     name: acapy
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/acapy-0.1.9/acapy-0.1.9.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/acapy-0.1.9/acapy-0.1.9.tgz
     version: 0.1.9
   - apiVersion: v2
     appVersion: 1.3.1
@@ -350,7 +350,7 @@ entries:
     name: acapy
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/acapy-0.1.8/acapy-0.1.8.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/acapy-0.1.8/acapy-0.1.8.tgz
     version: 0.1.8
   - apiVersion: v2
     appVersion: 1.3.1
@@ -377,7 +377,7 @@ entries:
     name: acapy
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/acapy-0.1.7/acapy-0.1.7.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/acapy-0.1.7/acapy-0.1.7.tgz
     version: 0.1.7
   - apiVersion: v2
     appVersion: 1.3.1
@@ -404,7 +404,7 @@ entries:
     name: acapy
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/acapy-0.1.6/acapy-0.1.6.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/acapy-0.1.6/acapy-0.1.6.tgz
     version: 0.1.6
   didcomm-mediator-credo:
   - apiVersion: v2
@@ -425,7 +425,7 @@ entries:
     name: didcomm-mediator-credo
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/didcomm-mediator-credo-0.6.5/didcomm-mediator-credo-0.6.5.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/didcomm-mediator-credo-0.6.5/didcomm-mediator-credo-0.6.5.tgz
     version: 0.6.5
   - apiVersion: v2
     appVersion: 0.1.0
@@ -445,7 +445,7 @@ entries:
     name: didcomm-mediator-credo
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/didcomm-mediator-credo-0.6.4/didcomm-mediator-credo-0.6.4.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/didcomm-mediator-credo-0.6.4/didcomm-mediator-credo-0.6.4.tgz
     version: 0.6.4
   - apiVersion: v2
     appVersion: 0.1.0
@@ -465,7 +465,7 @@ entries:
     name: didcomm-mediator-credo
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/didcomm-mediator-credo-0.6.3/didcomm-mediator-credo-0.6.3.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/didcomm-mediator-credo-0.6.3/didcomm-mediator-credo-0.6.3.tgz
     version: 0.6.3
   - apiVersion: v2
     appVersion: 0.1.0
@@ -485,7 +485,7 @@ entries:
     name: didcomm-mediator-credo
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/didcomm-mediator-credo-0.6.2/didcomm-mediator-credo-0.6.2.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/didcomm-mediator-credo-0.6.2/didcomm-mediator-credo-0.6.2.tgz
     version: 0.6.2
   - apiVersion: v2
     appVersion: 0.1.0
@@ -505,7 +505,7 @@ entries:
     name: didcomm-mediator-credo
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/didcomm-mediator-credo-0.6.1/didcomm-mediator-credo-0.6.1.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/didcomm-mediator-credo-0.6.1/didcomm-mediator-credo-0.6.1.tgz
     version: 0.6.1
   - apiVersion: v2
     appVersion: 0.1.0
@@ -525,7 +525,7 @@ entries:
     name: didcomm-mediator-credo
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/didcomm-mediator-credo-0.6.0/didcomm-mediator-credo-0.6.0.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/didcomm-mediator-credo-0.6.0/didcomm-mediator-credo-0.6.0.tgz
     version: 0.6.0
   - apiVersion: v2
     appVersion: 0.1.0
@@ -545,7 +545,7 @@ entries:
     name: didcomm-mediator-credo
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/didcomm-mediator-credo-0.5.0/didcomm-mediator-credo-0.5.0.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/didcomm-mediator-credo-0.5.0/didcomm-mediator-credo-0.5.0.tgz
     version: 0.5.0
   - apiVersion: v2
     appVersion: 0.1.0
@@ -565,7 +565,7 @@ entries:
     name: didcomm-mediator-credo
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/didcomm-mediator-credo-0.4.0/didcomm-mediator-credo-0.4.0.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/didcomm-mediator-credo-0.4.0/didcomm-mediator-credo-0.4.0.tgz
     version: 0.4.0
   - apiVersion: v2
     appVersion: 0.1.0
@@ -585,7 +585,7 @@ entries:
     name: didcomm-mediator-credo
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/didcomm-mediator-credo-0.3.3/didcomm-mediator-credo-0.3.3.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/didcomm-mediator-credo-0.3.3/didcomm-mediator-credo-0.3.3.tgz
     version: 0.3.3
   endorser-service:
   - apiVersion: v2
@@ -612,7 +612,7 @@ entries:
     name: endorser-service
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/endorser-service-1.1.1/endorser-service-1.1.1.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/endorser-service-1.1.1/endorser-service-1.1.1.tgz
     version: 1.1.1
   - apiVersion: v2
     appVersion: 1.1.1
@@ -638,7 +638,7 @@ entries:
     name: endorser-service
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/endorser-service-1.1.0/endorser-service-1.1.0.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/endorser-service-1.1.0/endorser-service-1.1.0.tgz
     version: 1.1.0
   - apiVersion: v2
     appVersion: 1.1.1
@@ -664,7 +664,7 @@ entries:
     name: endorser-service
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/endorser-service-1.0.0/endorser-service-1.0.0.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/endorser-service-1.0.0/endorser-service-1.0.0.tgz
     version: 1.0.0
   - apiVersion: v2
     appVersion: 1.1.1
@@ -690,7 +690,7 @@ entries:
     name: endorser-service
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/endorser-service-0.1.0/endorser-service-0.1.0.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/endorser-service-0.1.0/endorser-service-0.1.0.tgz
     version: 0.1.0
   mediator:
   - apiVersion: v2
@@ -711,7 +711,7 @@ entries:
     name: mediator
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/mediator-0.3.2/mediator-0.3.2.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/mediator-0.3.2/mediator-0.3.2.tgz
     version: 0.3.2
   - apiVersion: v2
     appVersion: 0.1.0
@@ -731,7 +731,7 @@ entries:
     name: mediator
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/mediator-0.3.1/mediator-0.3.1.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/mediator-0.3.1/mediator-0.3.1.tgz
     version: 0.3.1
   - apiVersion: v2
     appVersion: 0.1.0
@@ -751,7 +751,7 @@ entries:
     name: mediator
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/mediator-0.3.0/mediator-0.3.0.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/mediator-0.3.0/mediator-0.3.0.tgz
     version: 0.3.0
   vc-authn-oidc:
   - apiVersion: v2
@@ -782,7 +782,7 @@ entries:
     name: vc-authn-oidc
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/vc-authn-oidc-2.2.0/vc-authn-oidc-2.2.0.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/vc-authn-oidc-2.2.0/vc-authn-oidc-2.2.0.tgz
     version: 2.2.0
   - apiVersion: v2
     appVersion: 2.4.1
@@ -812,7 +812,7 @@ entries:
     name: vc-authn-oidc
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/vc-authn-oidc-2.1.2/vc-authn-oidc-2.1.2.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/vc-authn-oidc-2.1.2/vc-authn-oidc-2.1.2.tgz
     version: 2.1.2
   - apiVersion: v2
     appVersion: 2.4.1
@@ -842,7 +842,7 @@ entries:
     name: vc-authn-oidc
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/vc-authn-oidc-2.1.1/vc-authn-oidc-2.1.1.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/vc-authn-oidc-2.1.1/vc-authn-oidc-2.1.1.tgz
     version: 2.1.1
   - apiVersion: v2
     appVersion: 2.4.0
@@ -872,7 +872,7 @@ entries:
     name: vc-authn-oidc
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/vc-authn-oidc-2.1.0/vc-authn-oidc-2.1.0.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/vc-authn-oidc-2.1.0/vc-authn-oidc-2.1.0.tgz
     version: 2.1.0
   - apiVersion: v2
     appVersion: 2.4.0
@@ -902,7 +902,7 @@ entries:
     name: vc-authn-oidc
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/vc-authn-oidc-2.0.0/vc-authn-oidc-2.0.0.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/vc-authn-oidc-2.0.0/vc-authn-oidc-2.0.0.tgz
     version: 2.0.0
   - apiVersion: v2
     appVersion: 2.3.6
@@ -932,7 +932,7 @@ entries:
     name: vc-authn-oidc
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/vc-authn-oidc-1.0.0/vc-authn-oidc-1.0.0.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/vc-authn-oidc-1.0.0/vc-authn-oidc-1.0.0.tgz
     version: 1.0.0
   - apiVersion: v2
     appVersion: 2.3.6
@@ -962,7 +962,7 @@ entries:
     name: vc-authn-oidc
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/vc-authn-oidc-0.6.1/vc-authn-oidc-0.6.1.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/vc-authn-oidc-0.6.1/vc-authn-oidc-0.6.1.tgz
     version: 0.6.1
   - apiVersion: v2
     appVersion: 2.3.4
@@ -992,7 +992,7 @@ entries:
     name: vc-authn-oidc
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/vc-authn-oidc-0.6.0/vc-authn-oidc-0.6.0.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/vc-authn-oidc-0.6.0/vc-authn-oidc-0.6.0.tgz
     version: 0.6.0
   - apiVersion: v2
     appVersion: 2.3.4
@@ -1021,7 +1021,7 @@ entries:
     name: vc-authn-oidc
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/vc-authn-oidc-0.5.2/vc-authn-oidc-0.5.2.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/vc-authn-oidc-0.5.2/vc-authn-oidc-0.5.2.tgz
     version: 0.5.2
   - apiVersion: v2
     appVersion: 2.3.4
@@ -1050,7 +1050,7 @@ entries:
     name: vc-authn-oidc
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/vc-authn-oidc-0.5.1/vc-authn-oidc-0.5.1.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/vc-authn-oidc-0.5.1/vc-authn-oidc-0.5.1.tgz
     version: 0.5.1
   - apiVersion: v2
     appVersion: 2.3.4
@@ -1079,7 +1079,7 @@ entries:
     name: vc-authn-oidc
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/vc-authn-oidc-0.5.0/vc-authn-oidc-0.5.0.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/vc-authn-oidc-0.5.0/vc-authn-oidc-0.5.0.tgz
     version: 0.5.0
   - apiVersion: v2
     appVersion: 2.3.1
@@ -1108,7 +1108,7 @@ entries:
     name: vc-authn-oidc
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/vc-authn-oidc-0.4.5/vc-authn-oidc-0.4.5.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/vc-authn-oidc-0.4.5/vc-authn-oidc-0.4.5.tgz
     version: 0.4.5
   - apiVersion: v2
     appVersion: 2.3.0
@@ -1137,7 +1137,7 @@ entries:
     name: vc-authn-oidc
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/vc-authn-oidc-0.4.4/vc-authn-oidc-0.4.4.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/vc-authn-oidc-0.4.4/vc-authn-oidc-0.4.4.tgz
     version: 0.4.4
   - apiVersion: v2
     appVersion: 2.3.0
@@ -1166,6 +1166,6 @@ entries:
     name: vc-authn-oidc
     type: application
     urls:
-    - https://github.com/openwallet-foundation/helm-charts/releases/download/vc-authn-oidc-0.4.3/vc-authn-oidc-0.4.3.tgz
+    - https://github.com/digital-credential-frameworks/helm-charts/releases/download/vc-authn-oidc-0.4.3/vc-authn-oidc-0.4.3.tgz
     version: 0.4.3
 generated: "2026-10-07T21:01:19.306725569Z"
