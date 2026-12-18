@@ -1,3 +1,8 @@
+## [1.1.2](https://github.com/digital-credential-frameworks/helm-charts/compare/endorser-service-1.1.1...endorser-service-1.1.2) (2026-12-18)
+
+### Bug Fixes
+
+* **endorser-service:** point the acapy dependency at the new chart repo ([#157](https://github.com/digital-credential-frameworks/helm-charts/issues/157)) ([4bd854c](https://github.com/digital-credential-frameworks/helm-charts/commit/4bd854c730623bc19075c782e9aa4dee00ce0e84))
 ## [1.1.1](https://github.com/openwallet-foundation/helm-charts/compare/endorser-service-1.1.0...endorser-service-1.1.1) (2026-07-10)
 
 ### Bug Fixes
