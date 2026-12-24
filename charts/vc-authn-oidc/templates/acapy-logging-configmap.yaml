@@ -1,0 +1,28 @@
+{{- if .Values.acapy.enabled }}
+{{- $name := printf "%s-acapy-logging" .Release.Name | trunc 63 | trimSuffix "-" }}
+{{- $argfile := index .Values.acapy "argfile.yml" | default dict }}
+{{- if eq (get $argfile "log-config" | default "") "/home/aries/logging/logging_config.yml" }}
+{{- $volume := false }}
+{{- $mount := false }}
+{{- range .Values.acapy.extraVolumes }}
+{{- if and (kindIs "map" .) (eq (get . "name") "logging-config") }}
+{{- $configMap := get . "configMap" | default dict }}
+{{- if and (kindIs "map" $configMap) (eq (tpl (get $configMap "name" | default "") $) $name) }}{{- $volume = true }}{{- end }}
+{{- end }}
+{{- end }}
+{{- range .Values.acapy.extraVolumeMounts }}
+{{- if and (kindIs "map" .) (eq (get . "name") "logging-config") (eq (get . "mountPath") "/home/aries/logging") }}{{- $mount = true }}{{- end }}
+{{- end }}
+{{- if not (and $volume $mount) }}
+{{- fail "ACA-Py logging requires the logging-config volume and mount; retain them when overriding acapy.extraVolumes or acapy.extraVolumeMounts" }}
+{{- end }}
+{{- end }}
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ $name }}
+  labels: {{- include "vc-authn-oidc.labels" . | nindent 4 }}
+data:
+  logging_config.yml: |
+    {{- toYaml .Values.acapy.logging.config | nindent 4 }}
+{{- end }}
