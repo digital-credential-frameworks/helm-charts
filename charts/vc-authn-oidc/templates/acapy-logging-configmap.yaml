@@ -1,16 +1,19 @@
 {{- if .Values.acapy.enabled }}
 {{- $name := printf "%s-acapy-logging" .Release.Name | trunc 63 | trimSuffix "-" }}
-{{- $argfile := index .Values.acapy "argfile.yml" | default dict }}
+{{- $agent := index .Subcharts "acapy" }}
+{{- $argfile := include "common.tplvalues.render" (dict "value" (index $agent.Values "argfile.yml" | default dict) "context" $agent) | fromYaml }}
 {{- if eq (get $argfile "log-config" | default "") "/home/aries/logging/logging_config.yml" }}
 {{- $volume := false }}
 {{- $mount := false }}
-{{- range .Values.acapy.extraVolumes }}
+{{- $volumes := include "common.tplvalues.render" (dict "value" ($agent.Values.extraVolumes | default list) "context" $agent) | fromYamlArray }}
+{{- $mounts := include "common.tplvalues.render" (dict "value" ($agent.Values.extraVolumeMounts | default list) "context" $agent) | fromYamlArray }}
+{{- range $volumes }}
 {{- if and (kindIs "map" .) (eq (get . "name") "logging-config") }}
 {{- $configMap := get . "configMap" | default dict }}
-{{- if and (kindIs "map" $configMap) (eq (tpl (get $configMap "name" | default "") $) $name) }}{{- $volume = true }}{{- end }}
+{{- if and (kindIs "map" $configMap) (eq (get $configMap "name" | default "") $name) }}{{- $volume = true }}{{- end }}
 {{- end }}
 {{- end }}
-{{- range .Values.acapy.extraVolumeMounts }}
+{{- range $mounts }}
 {{- if and (kindIs "map" .) (eq (get . "name") "logging-config") (eq (get . "mountPath") "/home/aries/logging") }}{{- $mount = true }}{{- end }}
 {{- end }}
 {{- if not (and $volume $mount) }}
