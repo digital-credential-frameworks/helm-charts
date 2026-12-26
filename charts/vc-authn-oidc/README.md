@@ -54,6 +54,25 @@ export WEBHOOK_API_KEY=$(kubectl get secret --namespace my-namespace my-release-
 echo $WEBHOOK_API_KEY
 ```
 
+## ACA-Py JSON logging
+
+The controller uses JSON logging by default in version 2.5.0. To enable JSON
+logging for the bundled ACA-Py agent, set:
+
+```yaml
+acapy:
+  argfile.yml:
+    log-config: /home/aries/logging/logging_config.yml
+```
+
+The chart mounts a logging ConfigMap and restarts the agent when
+`acapy.logging.config` changes. ACA-Py's `argfile.yml.log-level` controls the
+effective log level. If overriding `acapy.extraVolumes`,
+`acapy.extraVolumeMounts`, or `acapy.podAnnotations`, retain their
+`logging-config` entries and `checksum/logging` annotation. Helm replaces
+volume and mount lists rather than merging them. An external ACA-Py agent or
+an `acapy.existingConfigmap` requires its own logging configuration.
+
 ## Uninstalling the Chart
 
 To uninstall/delete the `my-release` deployment:
@@ -168,6 +187,10 @@ kubectl delete secret,pvc --selector "app.kubernetes.io/instance"=my-release
 | Name                                                  | Description                                                                                                         | Value                                             |
 | ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- |
 | `acapy.enabled`                                       | Deploy AcaPy agent instance                                                                                         | `true`                                            |
+| `acapy.logging.config`                                | ACA-Py Python logging configuration, mounted for optional JSON logging                                              | `{}`                                              |
+| `acapy.podAnnotations`                                | Annotations for the ACA-Py pod; retain the logging checksum when overriding                                         | `{}`                                              |
+| `acapy.extraVolumes`                                  | Additional ACA-Py volumes; retain logging-config when overriding                                                    | `[]`                                              |
+| `acapy.extraVolumeMounts`                             | Additional ACA-Py mounts; retain logging-config when overriding                                                     | `[]`                                              |
 | `acapy.image.registry`                                |                                                                                                                     | `ghcr.io`                                         |
 | `acapy.image.repository`                              |                                                                                                                     | `openwallet-foundation/acapy-vc-authn-oidc-agent` |
 | `acapy.image.pullPolicy`                              |                                                                                                                     | `IfNotPresent`                                    |

@@ -8,5 +8,5 @@ dependencies:
 - name: common
   repository: https://charts.bitnami.com/bitnami
   version: 2.38.0
-digest: sha256:5c8d2ea856a0086650a10658e568b8ff50fb6cffa99be3773c6ab272676f5af1
-generated: "2026-10-06T17:24:39.491941-07:00"
+digest: sha256:52058b3a6745a8f52a4c1e42e5a6ecf3bc7ac5ca372a086a687de0469de48e99
+generated: "2026-12-24T14:06:35.386279-07:00"

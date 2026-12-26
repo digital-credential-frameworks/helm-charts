@@ -2,6 +2,8 @@ autoscaling:
   enabled: false
 
 acapy:
+  argfile.yml:
+    log-config: /home/aries/logging/logging_config.yml
   autoscaling:
     enabled: false
   persistence:
