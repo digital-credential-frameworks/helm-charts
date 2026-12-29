@@ -309,6 +309,49 @@ acapy:
   ## @param acapy.enabled Deploy AcaPy agent instance
   enabled: true
 
+  ## @param acapy.logging.config [object] ACA-Py Python logging configuration, mounted for optional JSON logging
+  logging:
+    config:
+      version: 1
+      disable_existing_loggers: false
+      formatters:
+        default:
+          "()": pythonjsonlogger.json.JsonFormatter
+          fmt: "%(asctime)s %(levelname)s %(name)s %(pathname)s %(lineno)d %(message)s %(wallet_id)s"
+      handlers:
+        console:
+          class: logging.StreamHandler
+          formatter: default
+          level: DEBUG
+          stream: ext://sys.stderr
+        rotating_file:
+          class: logging.FileHandler
+          formatter: default
+          level: DEBUG
+          filename: /dev/null
+          delay: true
+      root:
+        level: INFO
+        handlers:
+          - console
+          - rotating_file
+
+  ## @param acapy.podAnnotations [object] Annotations for the ACA-Py pod; retain the logging checksum when overriding
+  podAnnotations:
+    checksum/logging: '{{ toYaml .Values.logging.config | sha256sum }}'
+
+  ## @param acapy.extraVolumes [array] Additional ACA-Py volumes; retain logging-config when overriding
+  extraVolumes:
+    - name: logging-config
+      configMap:
+        name: '{{ printf "%s-acapy-logging" .Release.Name | trunc 63 | trimSuffix "-" }}'
+
+  ## @param acapy.extraVolumeMounts [array] Additional ACA-Py mounts; retain logging-config when overriding
+  extraVolumeMounts:
+    - name: logging-config
+      mountPath: /home/aries/logging
+      readOnly: true
+
   ## @param acapy.image.registry
   ## @param acapy.image.repository
   ## @param acapy.image.pullPolicy
@@ -375,6 +418,7 @@ acapy:
   ## @param acapy.argfile.yml.debug-webhooks Enable webhook debug logging. Default: false.
   ## @param acapy.argfile.yml.genesis-transactions-list Load YAML configuration for connecting to multiple HyperLedger Indy ledgers.
   ## @param acapy.argfile.yml.log-level Specifies a custom logging level as one of: ('debug', 'info', 'warning', 'error', 'critical')
+  ## Set acapy.argfile.yml.log-config to /home/aries/logging/logging_config.yml to enable JSON logging.
   ## @param acapy.argfile.yml.monitor-ping Send a webhook when a ping is sent or received.
   ## @param acapy.argfile.yml.multitenant-admin Specify whether to enable the multitenant admin api.
   ## @param acapy.argfile.yml.multitenant Enable multitenant mode.

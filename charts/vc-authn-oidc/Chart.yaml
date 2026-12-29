@@ -19,6 +19,7 @@ dependencies:
   - name: acapy
     version: 1.1.1
     repository: https://digital-credential-frameworks.github.io/helm-charts/
+    condition: acapy.enabled
   - name: mongodb
     version: 0.18.0
     repository: "oci://registry-1.docker.io/cloudpirates"
